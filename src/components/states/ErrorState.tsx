@@ -31,7 +31,7 @@ export function ErrorState({
       ) : null}
       {onRetry ? (
         <Button variant="outline" className="mt-6" onClick={onRetry}>
-          Try again
+          Retry
         </Button>
       ) : null}
     </div>
